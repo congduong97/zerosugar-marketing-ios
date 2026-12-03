@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://congduong97.github.io/zerosugar-marketing-ios/sitemap.xml
