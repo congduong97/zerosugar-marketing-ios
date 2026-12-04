@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zero Sugar – No Sugar Challenge &amp; Quit Sugar Tracker</title>
-  <meta name="description" content="Quit sugar one day at a time. Zero Sugar is a free no-sugar challenge app: pick 7, 30 or 100 days, check in daily, build a streak and track your progress. No account needed.">
+  <meta name="description" content="Quit sugar one day at a time. Zero Sugar is a free no-sugar challenge app: pick 7, 30 or 100 days, check in daily, build a streak and race friends in a group. No account needed.">
   <link rel="canonical" href="https://congduong97.github.io/zerosugar-marketing-ios/">
   <link rel="alternate" hreflang="en" href="https://congduong97.github.io/zerosugar-marketing-ios/">
   <link rel="alternate" hreflang="vi" href="https://congduong97.github.io/zerosugar-marketing-ios/vi/">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Zero Sugar">
   <meta property="og:title" content="Zero Sugar – Quit sugar, one day at a time">
-  <meta property="og:description" content="A simple no-sugar challenge tracker. Check in daily, build your streak, finish your challenge.">
+  <meta property="og:description" content="A simple no-sugar challenge tracker. Check in daily, build your streak, do it with friends.">
   <meta property="og:url" content="https://congduong97.github.io/zerosugar-marketing-ios/">
   <meta property="og:image" content="https://congduong97.github.io/zerosugar-marketing-ios/assets/og.png">
   <meta property="og:image:width" content="1200">
@@ -54,7 +54,9 @@
       { "@type": "Question", "name": "Is Zero Sugar free?",
         "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can download Zero Sugar and run your sugar-free challenges for free." } },
       { "@type": "Question", "name": "Do I need to create an account?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. Open the app, enter a name and a challenge length, and start. There is no sign-up." } },
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Open the app, enter a name and a challenge length, and start. There is no sign-up, not even for friend groups." } },
+      { "@type": "Question", "name": "Can I do the challenge with friends?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Create a group in the Friends tab and share the 6-character code. Up to 8 people can join, and the group shows who has checked in today and ranks everyone by streak. Friends see only your name, streak and day number, never your notes or calendar." } },
       { "@type": "Question", "name": "What counts as sugar?",
         "acceptedAnswer": { "@type": "Answer", "text": "You set the rule. Most people cut added sugar such as soft drinks, sweets, desserts and sweetened milk tea, and keep whole fruit. Zero Sugar tracks whether you kept your rule each day, not grams." } },
       { "@type": "Question", "name": "What happens if I slip up?",
@@ -64,7 +66,7 @@
       { "@type": "Question", "name": "How long should my no-sugar challenge be?",
         "acceptedAnswer": { "@type": "Answer", "text": "Any length from 1 to 365 days. 30 days is a popular first goal; 7 days is a good start if you want an easy win first." } },
       { "@type": "Question", "name": "Is my data private?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Your challenge, check-ins and notes are stored on your phone. The app sends anonymous usage statistics to help improve it, never your notes or name." } }
+        "acceptedAnswer": { "@type": "Answer", "text": "Your challenge, check-ins and notes are stored on your phone. If you join a friend group, only your name, streak and day number are shared with that group, and leaving the group deletes them. The app also sends anonymous usage statistics to help improve it, never your notes." } }
     ]
   }
   </script>
@@ -132,7 +134,7 @@
         <div class="steps" style="text-align:left">
           <div class="step"><h3>Choose your challenge</h3><p>Go sugar-free for 7, 30, 100 days, or any length up to a year.</p></div>
           <div class="step"><h3>Check in once a day</h3><p>“Did you avoid sugar today?” Tap yes or no. It takes two seconds.</p></div>
-          <div class="step"><h3>Build your streak</h3><p>Watch your progress bar fill, keep your streak alive and unlock milestones.</p></div>
+          <div class="step"><h3>Build your streak</h3><p>Watch your progress bar fill, unlock milestones, and invite friends to race you for the longest streak.</p></div>
         </div>
       </div>
     </section>
@@ -142,12 +144,12 @@
         <h2 class="section-title">Everything you need. Nothing you don't.</h2>
         <p class="section-sub">Zero Sugar is built for one job: helping you finish your sugar-free challenge.</p>
         <div class="features">
+          <div class="feature"><div class="ico">👯</div><h3>Friend groups</h3><p>Invite up to 7 friends with a code. See who has checked in today and who has the longest streak.</p></div>
           <div class="feature"><div class="ico">🔥</div><h3>Streaks</h3><p>See how many sugar-free days you've strung together. Don't break the chain.</p></div>
           <div class="feature"><div class="ico">📅</div><h3>Progress calendar</h3><p>Every day of your challenge at a glance: done, missed or still ahead.</p></div>
           <div class="feature"><div class="ico">📝</div><h3>Daily notes</h3><p>Write down cravings, wins or how you felt, like “ran 5k” or “skipped milk tea”.</p></div>
           <div class="feature"><div class="ico">⏰</div><h3>Gentle reminders</h3><p>A daily nudge at the time you choose. No reminder once you've checked in.</p></div>
-          <div class="feature"><div class="ico">🏆</div><h3>Milestones</h3><p>Celebrate reaching 30%, 50%, 70%, 90% and 100% of your challenge.</p></div>
-          <div class="feature"><div class="ico">🔒</div><h3>Private by default</h3><p>No account. Your challenge and notes stay on your phone.</p></div>
+          <div class="feature"><div class="ico">🔒</div><h3>Private by default</h3><p>No account. Your notes and calendar stay on your phone. Friends see only your name and streak.</p></div>
         </div>
       </div>
     </section>
@@ -174,12 +176,13 @@
         <h2 class="section-title center">Questions</h2>
         <div class="faq" style="margin-top:28px">
           <details><summary>Is Zero Sugar free?</summary><p>Yes. You can download Zero Sugar and run your sugar-free challenges for free.</p></details>
-          <details><summary>Do I need to create an account?</summary><p>No. Open the app, enter a name and a challenge length, and start. There is no sign-up.</p></details>
+          <details><summary>Do I need to create an account?</summary><p>No. Open the app, enter a name and a challenge length, and start. There is no sign-up, not even for friend groups.</p></details>
+          <details><summary>Can I do the challenge with friends?</summary><p>Yes. Create a group in the Friends tab and share the 6-character code. Up to 8 people can join, and the group shows who has checked in today and ranks everyone by streak. Friends see only your name, streak and day number, never your notes or calendar.</p></details>
           <details><summary>What counts as sugar?</summary><p>You set the rule. Most people cut added sugar such as soft drinks, sweets, desserts and sweetened milk tea, and keep whole fruit. Zero Sugar tracks whether you kept your rule each day, not grams.</p></details>
           <details><summary>What happens if I slip up?</summary><p>Mark the day as missed and keep going. Your challenge continues, your streak starts again, and the calendar shows every day honestly.</p></details>
           <details><summary>I forgot to check in yesterday. Can I still record it?</summary><p>Yes. When you open the app, it asks about any past days you have not answered so your history stays complete.</p></details>
           <details><summary>How long should my no-sugar challenge be?</summary><p>Any length from 1 to 365 days. 30 days is a popular first goal; 7 days is a good start if you want an easy win first.</p></details>
-          <details><summary>Is my data private?</summary><p>Your challenge, check-ins and notes are stored on your phone. The app sends anonymous usage statistics to help improve it, never your notes or name. See the <a href="https://congduong97.github.io/zerosugar-privacy/">privacy policy</a>.</p></details>
+          <details><summary>Is my data private?</summary><p>Your challenge, check-ins and notes are stored on your phone. If you join a friend group, only your name, streak and day number are shared with that group, and leaving the group deletes them. The app also sends anonymous usage statistics to help improve it, never your notes. See the <a href="https://congduong97.github.io/zerosugar-privacy/">privacy policy</a>.</p></details>
         </div>
       </div>
     </section>
